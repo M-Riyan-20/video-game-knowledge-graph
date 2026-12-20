@@ -33,3 +33,7 @@ Python, pandas, rdflib, networkx, pyvis, Protege
 1. Download `vgsales.csv` from Kaggle.
 2. `pip install -r requirements.txt`
 3. Change the CSV path in `kg_games.py`, then run `python kg_games.py`.
+
+## Author
+Muhammed Riyan 
+The University of Agriculture Peshawa
